@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.text.*?>
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<SplitPane dividerPositions="0.5"
+           prefHeight="400.0"
+           prefWidth="600.0"
+           xmlns="http://javafx.com/javafx/8"
+           xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="ControllerPackage.LoginController">
+
+   <items>
+
+      <!-- LEFT SIDE: SIGN IN -->
+      <AnchorPane style="-fx-background-color: white;">
+         <children>
+
+            <VBox alignment="CENTER" spacing="12.0"
+                  AnchorPane.topAnchor="0.0"
+                  AnchorPane.bottomAnchor="0.0"
+                  AnchorPane.leftAnchor="0.0"
+                  AnchorPane.rightAnchor="0.0">
+
+               <Text fill="MAGENTA" text="Welcome Back">
+                  <font>
+                     <Font name="Berlin Sans FB Demi Bold" size="23.0"/>
+                  </font>
+               </Text>
+
+               <Text fill="MAGENTA" text="Sign in to continue">
+                  <font>
+                     <Font size="15.0"/>
+                  </font>
+               </Text>
+
+               <TextField fx:id="sUserName"
+                          prefWidth="200"
+                          maxWidth="200"
+                          promptText="User Name"/>
+
+               <PasswordField fx:id="sPassword"
+                              prefWidth="200"
+                              maxWidth="200"
+                              promptText="Password"/>
+
+               <Text fx:id="signInErrorMessage" fill="RED">
+                  <font>
+                     <Font size="10.0"/>
+                  </font>
+               </Text>
+
+               <Button fx:id="signIn"
+                       text="Sign In"
+                       prefWidth="120"
+                       style="-fx-background-color: #FF00FF; -fx-text-fill: white;"
+                       onAction="#SignInLogic"/>
+
+            </VBox>
+
+         </children>
+      </AnchorPane>
+
+      <!-- RIGHT SIDE: SIGN UP -->
+      <AnchorPane style="-fx-background-color: #FF00FF;">
+         <children>
+
+            <VBox alignment="CENTER" spacing="10.0"
+                  AnchorPane.topAnchor="0.0"
+                  AnchorPane.bottomAnchor="0.0"
+                  AnchorPane.leftAnchor="0.0"
+                  AnchorPane.rightAnchor="0.0">
+
+               <Text fill="WHITE" text="Hello, Friend">
+                  <font>
+                     <Font name="Berlin Sans FB Demi Bold" size="23.0"/>
+                  </font>
+               </Text>
+
+               <Text fill="WHITE"
+                     text="Sign up and start your personal diary - your thoughts, your space your story"
+                     wrappingWidth="220">
+                  <font>
+                     <Font size="10.0"/>
+                  </font>
+               </Text>
+
+               <TextField fx:id="firstName"
+                          prefWidth="200"
+                          maxWidth="200"
+                          promptText="First Name"/>
+
+               <TextField fx:id="lastName"
+                          prefWidth="200"
+                          maxWidth="200"
+                          promptText="Last Name"/>
+
+               <TextField fx:id="userName"
+                          prefWidth="200"
+                          maxWidth="200"
+                          promptText="User Name"/>
+
+               <PasswordField fx:id="password"
+                              prefWidth="200"
+                              maxWidth="200"
+                              promptText="Password"/>
+
+               <Text fx:id="signUpErrorMessage" fill="WHITE">
+                  <font>
+                     <Font size="10.0"/>
+                  </font>
+               </Text>
+
+               <Button fx:id="signUp"
+                       text="Sign Up"
+                       prefWidth="120"
+                       style="-fx-background-color: white; -fx-text-fill: magenta;"
+                       onAction="#SignUpLogic"/>
+
+            </VBox>
+
+         </children>
+      </AnchorPane>
+
+   </items>
+
+</SplitPane>

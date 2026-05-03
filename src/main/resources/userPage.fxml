@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.text.*?>
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="400.0"
+            prefWidth="600.0"
+            style="-fx-background-color: #ff00ff;"
+            xmlns="http://javafx.com/javafx/8"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="ControllerPackage.UserPage">
+
+   <children>
+
+      <!-- TOP BAR -->
+      <HBox spacing="10"
+            AnchorPane.topAnchor="10"
+            AnchorPane.leftAnchor="10"
+            AnchorPane.rightAnchor="10">
+
+         <DatePicker fx:id="date"
+                     onAction="#DatePickLogic"/>
+
+         <Region HBox.hgrow="ALWAYS"/>
+
+         <Text fx:id="username" fill="WHITE">
+            <font>
+               <Font name="System Bold" size="18.0"/>
+            </font>
+         </Text>
+
+      </HBox>
+
+      <!-- MAIN TEXT AREA -->
+      <TextArea fx:id="notes"
+                prefHeight="280"
+                prefWidth="450"
+                AnchorPane.topAnchor="60"
+                AnchorPane.bottomAnchor="60"
+                AnchorPane.leftAnchor="20"
+                AnchorPane.rightAnchor="140"/>
+
+      <!-- RIGHT SIDE BUTTONS -->
+      <VBox spacing="10"
+            AnchorPane.topAnchor="60"
+            AnchorPane.rightAnchor="20">
+
+         <Button text="Save"
+                 fx:id="save"
+                 onAction="#SaveLogic"
+                 prefWidth="90"
+                 style="-fx-background-color: white; -fx-text-fill: #28ab17;"/>
+
+         <Button text="User info"
+                 fx:id="userinfo"
+                 onAction="#UserInfoLogic"
+                 prefWidth="90"
+                 style="-fx-background-color: white;"/>
+
+         <Button text="Delete"
+                 fx:id="delete"
+                 onAction="#DeleteLogic"
+                 prefWidth="90"
+                 style="-fx-background-color: white; -fx-text-fill: red;"/>
+
+         <Button text="Log out"
+                 fx:id="logout"
+                 onAction="#LogoutLogic"
+                 prefWidth="90"
+                 style="-fx-background-color: white;"/>
+
+      </VBox>
+
+   </children>
+</AnchorPane>

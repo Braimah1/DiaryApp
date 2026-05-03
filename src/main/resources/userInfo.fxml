@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.text.*?>
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="400.0"
+            prefWidth="600.0"
+            style="-fx-background-color: #ff00ff;"
+            xmlns="http://javafx.com/javafx/8"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="ControllerPackage.UserInfo">
+
+    <children>
+
+        <!-- TOP BUTTONS -->
+        <Button layoutX="17.0"
+                layoutY="20.0"
+                text="DELETE ACCOUNT"
+                textFill="RED"
+                style="-fx-background-color: white;"
+                onAction="#DeleteAccountLogic">
+            <font>
+                <Font name="System Bold" size="12.0"/>
+            </font>
+        </Button>
+
+        <Button layoutX="487.0"
+                layoutY="20.0"
+                text="GO BACK"
+                style="-fx-background-color: white;"
+                onAction="#GoBackLogic">
+            <font>
+                <Font size="12.0"/>
+            </font>
+        </Button>
+
+        <!-- CENTER CARD -->
+        <StackPane AnchorPane.topAnchor="70"
+                   AnchorPane.leftAnchor="0"
+                   AnchorPane.rightAnchor="0">
+
+            <GridPane alignment="CENTER"
+                      hgap="10"
+                      vgap="15">
+
+                <rowConstraints>
+                    <RowConstraints minHeight="40"/>
+                    <RowConstraints minHeight="40"/>
+                    <RowConstraints minHeight="40"/>
+                    <RowConstraints minHeight="40"/>
+                </rowConstraints>
+
+                <!-- TITLE -->
+                <Text text="USER INFORMATION"
+                      fill="WHITE"
+                      GridPane.rowIndex="0"
+                      GridPane.columnIndex="0"
+                      GridPane.columnSpan="2">
+                    <font>
+                        <Font name="System Bold" size="23.0"/>
+                    </font>
+                </Text>
+
+                <!-- FIELDS -->
+                <Text text="First Name:"
+                      fill="WHITE"
+                      GridPane.rowIndex="1"
+                      GridPane.columnIndex="0"/>
+
+                <Text fx:id="firstName"
+                      fill="WHITE"
+                      GridPane.rowIndex="1"
+                      GridPane.columnIndex="1"/>
+
+                <Text text="Last Name:"
+                      fill="WHITE"
+                      GridPane.rowIndex="2"
+                      GridPane.columnIndex="0"/>
+
+                <Text fx:id="lastName"
+                      fill="WHITE"
+                      GridPane.rowIndex="2"
+                      GridPane.columnIndex="1"/>
+
+                <Text text="User Name:"
+                      fill="WHITE"
+                      GridPane.rowIndex="3"
+                      GridPane.columnIndex="0"/>
+
+                <Text fx:id="userName"
+                      fill="WHITE"
+                      GridPane.rowIndex="3"
+                      GridPane.columnIndex="1"/>
+
+            </GridPane>
+
+        </StackPane>
+
+        <!-- PASSWORD + ACTION AREA -->
+        <VBox spacing="10"
+              alignment="CENTER"
+              layoutX="0"
+              layoutY="300"
+              prefWidth="600">
+
+            <TextField fx:id="password"
+                       maxWidth="200"
+                       prefWidth="200"
+                       promptText="New Password"/>
+
+            <Button text="Change Password"
+                    style="-fx-background-color: white;"
+                    onAction="#ChangePasswordLogic"/>
+
+        </VBox>
+
+    </children>
+</AnchorPane>
